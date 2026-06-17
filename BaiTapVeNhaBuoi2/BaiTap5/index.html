@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Khảo sát dịch vụ khách hàng</h1>
+    Độ tuổi của bạn :<input />
+
+
+   <table border="1">
+  <tr>
+    <td>      
+      <strong>Giới tính của bạn là gì?</strong>
+      <br /><br />
+
+     
+      <label><input type="radio" name="gioi-tinh" value="nam" /> Nam</label>
+      <label><input type="radio" name="gioi-tinh" value="nu" /> Nữ</label>
+      <label><input type="radio" name="gioi-tinh" value="khac" /> Khác</label>
+    </td>
+  </tr>
+</table>
+
+<table border="1">
+<tr>
+    <td>
+        <strong>Dịch vụ bạn đang quan tâm(có thể chọn nhiều):</strong>
+        <br>
+        <label><input type="checkbox" name="Website" value="W">Website</label>
+         <label><input type="checkbox" name="App-mobile" value="M">Mobile App</label>
+          <label><input type="checkbox" name="Mar" value="M">Marketing</label>
+    </td>
+</tr>
+</table>
+
+<table >
+    <tr>
+        <td style="vertical-align: middle; padding-bottom: 10px;">
+            <strong>Quốc gia đang sinh sống:</strong>
+        </td>
+        <td>
+            <select>
+                <option value="" disabled selected>--Vui lòng chọn--</option>
+                <option value="vn">Việt Nam</option>
+                <option value="jp">Nhật Bản</option>
+                <option value="us">Hoa Kỳ</option>
+            </select>
+        </td>   
+    </tr>
+    <tr>
+        <td colspan="2">
+            <button type="submit">Gửi thông tin</button>
+        </td>
+    </tr>
+</table>
+
+  </body>
+</html>

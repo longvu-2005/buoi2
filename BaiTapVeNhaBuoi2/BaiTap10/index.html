@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 10: Giao diện hóa đơn và đánh giá toàn diện</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            max-width: 650px; 
+            margin: 0 auto;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+        .invoice-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #2980b9;
+            margin-bottom: 10px;
+            display: block;
+        }
+        /* CSS cho Bảng hóa đơn */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f8f9fa;
+            color: #2c3e50;
+        }
+        td ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .total-price {
+            text-align: right;
+            font-size: 16px;
+            color: #e74c3c;
+            margin-bottom: 25px;
+        }
+        /* CSS cho Form đánh giá */
+        fieldset {
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 20px;
+            margin-bottom: 20px;
+            background-color: #fdfdfd;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+            color: #2c3e50;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Chi tiết hóa đơn mua hàng</h2>
+
+        <section>
+            <span class="invoice-title">Hóa đơn điện tử #HD-20260310</span>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tên sản phẩm</th>
+                        <th>Chi tiết</th>
+                        <th>Đơn giá</th>
+                        <th>Thành tiền</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Áo thun Lập trình viên</strong></td>
+                        <td>
+                            <ul>
+                                <li>Màu sắc: Đen</li>
+                                <li>Kích cỡ: XL</li>
+                                <li>Chất liệu: Cotton 100%</li>
+                            </ul>
+                        </td>
+                        <td>250.000đ</td>
+                        <td>250.000đ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Bàn phím cơ</strong></td>
+                        <td>
+                            <ul>
+                                <li>Switch: Red</li>
+                                <li>Layout: TKL</li>
+                            </ul>
+                        </td>
+                        <td>800.000đ</td>
+                        <td>800.000đ</td>
+                    </tr>
+                </tbody>
+            </table>  
+            <div class="total-price">
+                <strong>Tổng tiền thanh toán: 1.050.000đ</strong>
+            </div>
+        </section>
+
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>Phản hồi của bạn</legend>
+                
+                <div class="form-group">
+                    <label for="rating">Mức độ hài lòng:</label>
+                    <select id="rating" name="rating" required>
+                        <option value="" disabled selected>-- Vui lòng chọn số sao --</option>
+                        <option value="1">1 sao (Rất tệ)</option>
+                        <option value="2">2 sao (Chưa hài lòng)</option>
+                        <option value="3">3 sao (Bình thường)</option>
+                        <option value="4">4 sao (Hài lòng)</option>
+                        <option value="5">5 sao (Tuyệt vời)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="comment">Lời nhận xét chi tiết:</label>
+                    <textarea id="comment" name="comment" placeholder="Nhập ý kiến đóng góp của bạn tại đây để cửa hàng cải thiện dịch vụ..."></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit">Gửi phản hồi của bạn</button>
+        </form>
+    </div>
+
+</body>
+</html>
